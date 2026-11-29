@@ -98,10 +98,14 @@ namespace AlibreAddOnManager
                 if (_parentWindow != IntPtr.Zero)
                 {
                     _form.Show(new WindowHandle(_parentWindow));
+                    _form.ShowInTaskbar = true;
+                    _form.TopMost = true;
                 }
                 else
                 {
                     _form.Show();
+                    _form.ShowInTaskbar = true;
+                    _form.TopMost = true;
                 }
             }
             catch (Exception ex)
