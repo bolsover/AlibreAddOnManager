@@ -593,7 +593,7 @@ namespace AlibreAddOnManager.Ui
             this.ShowIcon = false;
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Alibre Add-On Manager";
+            this.Text = "Extensions Manager";
             this.Load += new System.EventHandler(this.ManagerForm_Load);
             this.menuStrip.ResumeLayout(false);
             this.menuStrip.PerformLayout();

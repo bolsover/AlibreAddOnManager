@@ -13,7 +13,7 @@ namespace AlibreAddOnManager
     /// </summary>
     public class AddOnManagerAddOn : IAlibreAddOn
     {
-        public const string Title = "Manage Add-Ons";
+        public const string Title = "Extensions Manager";
 
         private const int MenuIdRoot = 7301;
         private const int MenuIdManage = 7302;
@@ -41,8 +41,8 @@ namespace AlibreAddOnManager
         {
             switch (menuId)
             {
-                case MenuIdRoot: return "Manage Add-Ons";
-                case MenuIdManage: return "Manage Add-Ons";
+                case MenuIdRoot: return "Extensions Manager";
+                case MenuIdManage: return "Extensions Manager";
                 default: return string.Empty;
             }
         }
